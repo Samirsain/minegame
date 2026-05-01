@@ -41,11 +41,12 @@ export default function LoginPage() {
       const data = await res.json()
       if (!res.ok) { toast.error('Login Failed', { description: data.error || 'Phone or password incorrect' }); setIsLoggingIn(false); return }
       localStorage.setItem('user-registered', 'true')
+      
       window.dispatchEvent(new Event('storage'))
       toast.success('Welcome Back!', { description: 'Login successful' })
       router.replace('/')
     } catch {
-      toast.error('Network Error', { description: 'Check your connection and try again.' })
+      toast.error('Login Failed', { description: 'Please try again.' })
       setIsLoggingIn(false)
     }
   }
@@ -64,7 +65,7 @@ export default function LoginPage() {
           animate={{ opacity: 1, scale: 1 }}
           className="flex flex-col items-center justify-center mb-8"
         >
-          <img src="/assets/logo-main.svg" alt="WinPay" className="h-16 w-auto mx-auto mb-4 object-contain brightness-110" />
+          <img src="/logo.svg" alt="WinPay" className="h-16 w-auto mx-auto mb-4 object-contain brightness-110" />
           <h1 className="text-3xl font-heading font-black text-foreground tracking-tighter">WinPay</h1>
           <p className="text-sm text-muted-foreground mt-1">WinPay Platform</p>
         </motion.div>

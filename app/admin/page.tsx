@@ -358,7 +358,7 @@ export default function AdminPage() {
         position: 'sticky', top: 0, zIndex: 10,
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-          <img src="/assets/logo-main.svg" alt="WinPay" style={{ height: 32, objectFit: 'contain' }} />
+          <img src="/logo.svg" alt="WinPay" style={{ height: 32, objectFit: 'contain' }} />
           <div>
             <div style={{ fontWeight: 700, fontSize: 15, display: 'flex', alignItems: 'center', gap: 8 }}>
               WinPay Admin

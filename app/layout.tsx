@@ -31,10 +31,9 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: '/favicon-96x96.png', sizes: '96x96', type: 'image/png' },
-      { url: '/favicon.ico' }
+      { url: '/icon.svg', type: 'image/svg+xml' }
     ],
-    shortcut: '/favicon.ico',
+    shortcut: '/icon.svg',
     apple: '/apple-touch-icon.png',
   },
   openGraph: {
@@ -44,7 +43,7 @@ export const metadata: Metadata = {
     siteName: 'WinPay',
     images: [
       {
-        url: '/assets/logo-main.svg', // Fallback, using logo if og-banner.jpg is missing
+        url: '/logo.svg', // Fallback, using logo if og-banner.jpg is missing
         width: 1200,
         height: 630,
         alt: 'WinPay Logo',
@@ -57,7 +56,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: "WinPay — ₹225 FREE Paytm Cash!",
     description: "Register karo, ₹225 pao, aur roz kamaao. Instant Paytm withdrawal!",
-    images: ['/assets/logo-main.svg'],
+    images: ['/logo.svg'],
   },
   appleWebApp: {
     capable: true,

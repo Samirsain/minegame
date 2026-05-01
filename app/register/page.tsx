@@ -94,7 +94,7 @@ function RegisterContent() {
         router.replace('/')
       }, 3000)
     } catch (err) {
-      toast.error('Network Error', { description: 'Please check your connection and try again.' })
+      toast.error('Registration Failed', { description: 'Please try again.' })
       setIsRegistering(false)
     }
   }
@@ -125,7 +125,7 @@ function RegisterContent() {
           animate={{ opacity: 1, scale: 1 }}
           className="flex justify-center mb-8"
         >
-          <img src="/assets/logo-main.svg" alt="WinPay" className="h-16 w-auto object-contain brightness-110 drop-shadow-sm" loading="eager" />
+          <img src="/logo.svg" alt="WinPay" className="h-16 w-auto object-contain brightness-110 drop-shadow-sm" loading="eager" />
         </motion.div>
 
         {/* Headline */}

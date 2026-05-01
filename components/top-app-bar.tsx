@@ -69,8 +69,8 @@ export function TopAppBar({ showBack = false }: { showBack?: boolean }) {
             </motion.button>
           )}
           <Link href="/" className="flex items-center">
-            <div className="h-8 flex items-center justify-center">
-              <img src="/assets/logo-main.svg" alt="WinPay" className="h-full w-auto object-contain brightness-110 drop-shadow-sm" loading="eager" />
+            <div className="h-11 flex items-center justify-center">
+              <img src="/logo.svg" alt="WinPay" className="h-full w-auto object-contain brightness-110 drop-shadow-sm" loading="eager" />
             </div>
           </Link>
         </div>
@@ -134,8 +134,8 @@ export function TopAppBar({ showBack = false }: { showBack?: boolean }) {
               {/* Drawer Header */}
               <div className="p-5 pb-4 border-b border-border/50 bg-gradient-to-b from-secondary/30 to-transparent">
                 <div className="flex items-center justify-between mb-5">
-                  <div className="h-7 flex items-center">
-                    <img src="/assets/logo-main.svg" alt="WinPay" className="h-full w-auto object-contain brightness-110" loading="eager" />
+                  <div className="h-10 flex items-center">
+                    <img src="/logo.svg" alt="WinPay" className="h-full w-auto object-contain brightness-110" loading="eager" />
                   </div>
                   <motion.button
                     whileTap={{ scale: 0.85 }}

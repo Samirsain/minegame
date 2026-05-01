@@ -54,7 +54,22 @@ export function UserProvider({ children }: { children: ReactNode }) {
     const loadSession = async () => {
       try {
         const res = await fetch('/api/auth/session')
-        if (!res.ok) throw new Error('API unavailable')
+        
+        if (!res.ok) {
+          // Silent fallback to local storage
+          const localRegistered = localStorage.getItem('user-registered') === 'true'
+          if (localRegistered) {
+            setUser(prev => ({
+              ...prev,
+              isRegistered: true,
+              name: localStorage.getItem('user-name') || 'Player',
+              mobile: localStorage.getItem('user-mobile') || '',
+              avatar: getAvatarForUser(localStorage.getItem('user-mobile') || ''),
+            }))
+          }
+          return
+        }
+
         const data = await res.json()
 
         if (data.authenticated && data.user) {
@@ -79,7 +94,17 @@ export function UserProvider({ children }: { children: ReactNode }) {
           }
         }
       } catch (error) {
-        console.error('Failed to load session', error)
+        // Fallback gracefully without console error spam
+        const localRegistered = localStorage.getItem('user-registered') === 'true'
+        if (localRegistered) {
+          setUser(prev => ({
+            ...prev,
+            isRegistered: true,
+            name: localStorage.getItem('user-name') || 'Player',
+            mobile: localStorage.getItem('user-mobile') || '',
+            avatar: getAvatarForUser(localStorage.getItem('user-mobile') || ''),
+          }))
+        }
       }
     }
     
