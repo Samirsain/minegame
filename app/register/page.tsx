@@ -125,7 +125,7 @@ function RegisterContent() {
           animate={{ opacity: 1, scale: 1 }}
           className="flex justify-center mb-8"
         >
-          <img src="/logo.svg" alt="WinPay" className="h-16 w-auto object-contain brightness-110 drop-shadow-sm" loading="eager" />
+          <img src="/assets/logo-main.svg" alt="WinPay" className="h-16 w-auto object-contain brightness-110 drop-shadow-sm" loading="eager" />
         </motion.div>
 
         {/* Headline */}

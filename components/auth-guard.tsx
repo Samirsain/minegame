@@ -43,7 +43,7 @@ export function AuthGuard({ children }: { children: React.ReactNode }) {
           animate={{ opacity: 1, scale: 1 }}
           className="flex flex-col items-center gap-4"
         >
-          <img src="/logo.svg" alt="WinPay" className="h-16 w-auto object-contain brightness-110 drop-shadow-sm" />
+          <img src="/assets/logo-main.svg" alt="WinPay" className="h-16 w-auto object-contain brightness-110 drop-shadow-sm" />
           <motion.div
             animate={{ rotate: 360 }}
             transition={{ duration: 1, repeat: Infinity, ease: 'linear' }}

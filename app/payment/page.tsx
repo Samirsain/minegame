@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useRef } from 'react'
+import { useState, useRef, Suspense } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { motion, AnimatePresence } from 'framer-motion'
 import Image from 'next/image'
@@ -16,6 +16,18 @@ const TRUST_BADGES = [
 ]
 
 export default function PaymentPage() {
+  return (
+    <Suspense fallback={
+      <div className="min-h-screen flex items-center justify-center bg-background">
+        <div className="w-6 h-6 border-2 border-border border-t-primary rounded-full animate-spin" />
+      </div>
+    }>
+      <PaymentContent />
+    </Suspense>
+  )
+}
+
+function PaymentContent() {
   const router = useRouter()
   const searchParams = useSearchParams()
   const initialAmount = Number(searchParams.get('amount')) || 500

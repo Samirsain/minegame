@@ -50,7 +50,7 @@ export default function AdminLogin() {
             animate={{ scale: 1 }}
             className="mb-4"
           >
-            <img src="/logo.svg" alt="WinPay" className="h-16 w-auto mx-auto object-contain brightness-110 drop-shadow-2xl" />
+            <img src="/assets/logo-main.svg" alt="WinPay" className="h-16 w-auto mx-auto object-contain brightness-110 drop-shadow-2xl" />
           </motion.div>
           <h1 className="text-3xl font-heading font-black text-foreground tracking-tighter">ADMIN ACCESS</h1>
           <p className="text-xs text-muted-foreground mt-2 uppercase tracking-widest font-bold opacity-60">Secure Management Portal</p>

@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     siteName: 'WinPay',
     images: [
       {
-        url: '/logo.svg', // Fallback, using logo if og-banner.jpg is missing
+        url: '/assets/logo-main.svg', // Fallback, using logo if og-banner.jpg is missing
         width: 1200,
         height: 630,
         alt: 'WinPay Logo',
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: "WinPay — ₹225 FREE Paytm Cash!",
     description: "Register karo, ₹225 pao, aur roz kamaao. Instant Paytm withdrawal!",
-    images: ['/logo.svg'],
+    images: ['/assets/logo-main.svg'],
   },
   appleWebApp: {
     capable: true,
